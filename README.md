@@ -55,4 +55,10 @@ hf upload ehzawad/orpheus-bangla-emotional-tts-demo space . --repo-type space
 hf upload ehzawad/orpheus-bangla-emotional-tts-demo orpheus_bn.py orpheus_bn.py --repo-type space
 ```
 
-The Space runs on ZeroGPU. Each visitor's GPU time comes from their own Hugging Face quota.
+The Space runs on ZeroGPU. Each visitor's GPU time comes from their own Hugging Face quota. The model repo is gated,
+so the Space needs a read-only token as its `HF_TOKEN` secret.
+
+## License
+
+The model is licensed under the [ehzawad Research-Only Non-Commercial Model License 1.0](https://huggingface.co/ehzawad/orpheus-bangla-emotional-tts#license): non-commercial research and R&D only, with credit
+to Emrul Hasan Zawad (ehzawad) and a citation of the model. Downloading it requires accepting that license on its page.

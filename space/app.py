@@ -43,11 +43,17 @@ INTRO = f"""
 Orpheus TTS model fine-tuned for Bangla. Type Bangla text (up to {MAX_CHARS} characters) and press **Speak**.
 Long text is spoken sentence by sentence, and every run sounds a little different.
 """
-FOOTER = """
-This demo is for research and evaluation. Don't use generated speech to impersonate anyone, to deceive or to
-defraud. The GPU time comes from your own Hugging Face ZeroGPU quota. Text you enter is only used to make the audio.
+FOOTER = f"""
+**Research-only, non-commercial.** This is the author's official demonstration of a model licensed under the
+[ehzawad Research-Only Non-Commercial Model License 1.0](https://huggingface.co/{orpheus_bn.MODEL_ID}#license). Use it
+only for non-commercial research or to evaluate the model, not at scale or inside another product or service. Audio you
+get here falls under the same license, so credit Emrul Hasan Zawad (ehzawad) and cite the model wherever you use it.
+Never use it to impersonate anyone, to deceive or to defraud. Commercial or production use needs written permission
+(ehzawad@gmail.com). The GPU time comes from your own Hugging Face ZeroGPU quota. Text you enter is only used to make
+the audio.
 """
-ACCEPT = "I will use this demo only for research or evaluation, and never to impersonate, deceive or defraud anyone"
+ACCEPT = ("I will use this demo and its audio only for non-commercial research or to evaluate the model, never to "
+          "impersonate, deceive or defraud anyone, and I accept the ehzawad Research-Only Non-Commercial Model License 1.0")
 EXAMPLES = [
     ["আজকের আবহাওয়াটা খুব সুন্দর, চলো একটু বাইরে ঘুরে আসি।"],
     ["আমাদের দেশের নদীগুলো এখন অনেক শুকিয়ে গেছে। তবুও বর্ষাকালে সব আবার ভরে ওঠে।"],
